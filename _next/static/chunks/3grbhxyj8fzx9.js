@@ -1,1 +1,0 @@
-(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,21112,t=>{t.v(e=>Promise.all(["static/chunks/1d08zl3_nozpr.js"].map(e=>t.l(e))).then(()=>e(55563)))},48036,t=>{"use strict";t.i(47167),t.s(["f",0,function(t){return"/hoy-manana-y-siempre-web"+t}])}]);

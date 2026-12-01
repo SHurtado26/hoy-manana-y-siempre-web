@@ -1,4 +1,4 @@
 :HL["/hoy-manana-y-siempre-web/_next/static/chunks/1tdunyq4ff7wj.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"llk_LBw1a0kCl9q-d3YNM","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"6BnS7fGVaXWlWU_-otkCc","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
