@@ -1,4 +1,4 @@
-:HL["/hoy-manana-y-siempre-web/_next/static/chunks/1id4wvdnl4n-t.css","style"]
+:HL["/hoy-manana-y-siempre-web/_next/static/chunks/2akwy14rz29af.css","style"]
 :HC["/",""]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"fzurn658XEzfVMGQHJ_Z9","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"2F90u_hu_xFEqzwbLE9O0","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
