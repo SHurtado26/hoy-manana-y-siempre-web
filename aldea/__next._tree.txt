@@ -1,6 +1,6 @@
-:HL["/hoy-manana-y-siempre-web/_next/static/chunks/2x_j3csj64lmg.css","style"]
+:HL["/hoy-manana-y-siempre-web/_next/static/chunks/2edbx8hif_0b5.css","style"]
 :HL["/hoy-manana-y-siempre-web/_next/static/chunks/1tdunyq4ff7wj.css","style"]
 :HC["/",""]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"aldea","h":96,"c":"$Q2"}]]
-0:{"b":"tmQ4CLtKvdM_xw8x7F8dG","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ycUGKB59esKSyj0bhqSSr","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
