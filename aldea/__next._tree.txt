@@ -2,4 +2,4 @@
 :HL["/hoy-manana-y-siempre-web/_next/static/css/4f367dad93b2062d.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"aldea","h":96,"c":"$Q2"}]]
-0:{"b":"JFkyVfryLjsy_XLWCDzz1","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"LDrPBEdTkR2WV80zI6pHD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
