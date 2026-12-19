@@ -1,5 +1,5 @@
-:HL["/hoy-manana-y-siempre-web/_next/static/css/90a982d36816f93a.css","style"]
+:HL["/hoy-manana-y-siempre-web/_next/static/css/c2aad9b34a3fa283.css","style"]
 :HL["/hoy-manana-y-siempre-web/_next/static/css/603e4f2e4281f90a.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"encuentro","h":96,"c":"$Q2"}]]
-0:{"b":"DRTmspsSOt0QZxi2G8BYZ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"6D5m-EcTMNh0YNVFSiK_D","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
